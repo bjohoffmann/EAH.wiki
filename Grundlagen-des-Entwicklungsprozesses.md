@@ -1,0 +1,1 @@
+- Keine Umlaute in Kommentaren benutzen
